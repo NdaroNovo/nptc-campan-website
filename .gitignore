@@ -1,0 +1,9 @@
+# Ignore everything outside project
+../../*
+
+# Allow project files
+!.gitignore
+!*.php
+!*.md
+!assets/
+!includes/
